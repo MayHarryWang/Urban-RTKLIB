@@ -1,0 +1,5 @@
+C:\Windows\system32\wsl.exe --distribution Ubuntu-20.04 --exec /bin/bash -c "export CMAKE_COLOR_DIAGNOSTICS=ON && export CLION_IDE=TRUE && export JETBRAINS_IDE=TRUE && cd /home/chengwei/cssr_rtklib_texcup/cmake-build-debug && /usr/bin/cmake -DCMAKE_BUILD_TYPE=Debug -G 'CodeBlocks - Unix Makefiles' -S /home/chengwei/cssr_rtklib_texcup -B /home/chengwei/cssr_rtklib_texcup/cmake-build-debug; exitcode=$?; sleep 0.001; (exit $exitcode)"
+-- GTSAM include directory:  /usr/local/lib/cmake/GTSAM/../../../include
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/chengwei/cssr_rtklib_texcup/cmake-build-debug
